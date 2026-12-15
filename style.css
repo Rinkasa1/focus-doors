@@ -170,9 +170,12 @@ h1 span {
 }
 
 .card__img {
+  display: block;
   width: 100%;
-  height: 240px;
+  aspect-ratio: 3 / 4;
+  height: auto;
   object-fit: cover;
+  object-position: top;
 }
 
 .card__body {
@@ -409,7 +412,8 @@ h1 span {
   }
 
   .card__img {
-    height: 210px;
+    aspect-ratio: 3 / 4;
+    height: auto;
   }
 
   .modal__box {
